@@ -23,9 +23,9 @@
                 </tr>
             </thead>
             <tbody class="bg-white divide-y divide-gray-200">
-                @foreach($alumnos as $alumno)
+                @foreach($alumnos as $index => $alumno)
                 <tr>
-                    <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-900">{{ $alumno->id }}</td>
+                    <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-900">{{ $index + 1 }}</td>
                     <td class="px-4 py-3 whitespace-nowrap text-sm font-medium text-gray-900">{{ $alumno->alumno }}</td>
                     <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-500">{{ $alumno->curso->nombre }}</td>
                     <td class="px-4 py-3 whitespace-nowrap text-sm text-gray-500">{{ $alumno->fecha }}</td>
